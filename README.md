@@ -1,26 +1,63 @@
-# Nargis Portfolio — Enhanced Version
 
-## Run locally
-1. Extract this ZIP into a new folder (do not extract over your existing Downloads files).
-2. Open a terminal in the extracted `nargis-portfolio-enhanced` folder.
-3. Run:
+# Nargis Portfolio
+
+A personal portfolio website built to showcase my skills, projects, and journey as a Frontend Developer.
+
+## Tech Stack
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router
+- Vite
+
+## Features
+
+- Responsive design
+- Dark theme
+- Home, About, Skills, Projects, Experience and Contact sections
+- Project showcase
+- Contact information
+
+## Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/nargis25-ui/portfolio.git
+   ```
+
+2. Navigate to the project:
+
+   ```bash
+   cd portfolio
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the localhost URL provided by Vite.
+
+## Production Build
 
 ```bash
-npm install
-npm run dev
+npm run build
 ```
 
-4. Open the `Local` URL printed by Vite (usually http://localhost:5173/).
+## Author
 
-## Build check
-Run `npm run build` to check that the production bundle compiles.
+**Nargis**
 
-## Personal details to verify before publishing
-- Confirm `nargis25@navgurukul.org` is the email address you want public.
-- Replace the LinkedIn URL with your own profile URL.
-- Check that the EcoTrace AI repository is the correct public repository.
-- Add the AI Content Generator repository when you have one.
-- Add accurate degree/course and experience dates.
-- Add a real profile photo if you want one; the current avatar is a simple initials design.
+- GitHub: https://github.com/nargis25-ui
+- LinkedIn: https://www.linkedin.com/in/nargis-nargis-2206aa378/
 
-This project uses React + Vite + React Router and includes React imports in every JSX file to avoid the `React is not defined` runtime issue.
